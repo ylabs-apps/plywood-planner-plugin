@@ -5,7 +5,7 @@ description: Plan how to cut parts from plywood, MDF or melamine sheets and boar
 
 # Plan plywood cuts
 
-Use the Plywood Planner connector's tools for this task. If it is not connected, guide the user through Claude's connection and sign-in flow (a free account with Google or email).
+Use the Plywood Planner connector's tools for this task. If it is not connected, guide the user through Claude's connection and sign-in flow (an account with Google or email).
 
 ## Workflow
 

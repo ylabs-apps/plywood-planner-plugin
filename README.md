@@ -4,7 +4,7 @@ Plan how to cut your parts from plywood sheets and boards with less waste. Give 
 
 ## Use it
 
-1. Install the plugin, then connect Plywood Planner using Claude's connection flow and sign in to a free account (Google or email).
+1. Install the plugin, then connect Plywood Planner using Claude's connection flow and sign in to an account (Google or email).
 2. Ask Claude in plain words, for example: "Use Plywood Planner: 6 shelves 800 x 300 mm and 2 sides 1800 x 300 mm from 2440 x 1220 mm sheets, kerf 3 mm."
 3. Open the cut sheet link to print the diagram of every sheet with numbered parts and the cut order.
 
