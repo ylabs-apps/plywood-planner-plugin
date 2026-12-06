@@ -1,0 +1,42 @@
+{
+  "name": "plywood-planner",
+  "displayName": "Plywood Planner — Sheet Cut Lists",
+  "version": "1.0.0",
+  "description": "Plan how to cut your parts from plywood sheets and boards with less waste. Give a parts list and get a cutting diagram, a cut list, the offcuts worth keeping and a printable cut sheet, all with straight cuts a table saw, track saw or panel saw can make, allowing for the saw kerf and the grain. Ask for the saw steps and it explains each rip and crosscut in order.",
+  "author": {
+    "name": "Plywood Planner"
+  },
+  "license": "MIT",
+  "keywords": [
+    "cut list",
+    "cutting diagram",
+    "cut list optimizer",
+    "plywood cutting",
+    "plywood cut list",
+    "sheet cutting",
+    "panel cutting",
+    "sheet optimizer",
+    "cutting layout",
+    "woodworking",
+    "table saw",
+    "track saw",
+    "panel saw",
+    "saw kerf",
+    "cabinet making",
+    "furniture making",
+    "bookshelf plans",
+    "diy woodworking",
+    "mdf cutting",
+    "melamine",
+    "board cutting",
+    "material waste",
+    "grain direction"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "repository": "https://github.com/ylabs-apps/plywood-planner-plugin",
+  "homepage": "https://plywoodplanner.com/",
+  "privacyPolicyUrl": "https://plywoodplanner.com/privacy/",
+  "termsOfServiceUrl": "https://plywoodplanner.com/terms/",
+  "supportUrl": "https://plywoodplanner.com/contact/",
+  "documentationUrl": "https://plywoodplanner.com/connect/"
+}
