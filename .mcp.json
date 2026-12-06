@@ -2,7 +2,7 @@
   "mcpServers": {
     "plywood-planner": {
       "type": "http",
-      "url": "https://plywoodplanner.com/mcp"
+      "url": "https://mcp.plywoodplanner.com/mcp"
     }
   }
 }

@@ -10,7 +10,7 @@ Plan how to cut your parts from plywood sheets and boards with less waste. Give 
 
 ## Data
 
-This bundle contains instructions and a reference to the existing remote connector at https://plywoodplanner.com/mcp. Tool requests are handled by Plywood Planner (https://plywoodplanner.com/privacy/). Plans are not stored: the cut sheet link holds the plan. This bundle contains no separate storage service.
+This bundle contains instructions and a reference to the existing remote connector at https://mcp.plywoodplanner.com/mcp. Tool requests are handled by Plywood Planner (https://plywoodplanner.com/privacy/). Plans are not stored: the cut sheet link holds the plan. This bundle contains no separate storage service.
 
 ## Support
 
