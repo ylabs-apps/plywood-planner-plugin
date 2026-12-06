@@ -9,10 +9,10 @@ Use the Plywood Planner connector's tools for this task. If it is not connected,
 
 ## Workflow
 
-1. **Get the parts.** Ask only for what is missing: each part's size and quantity, the sheet size and thickness, the saw kerf, and which parts must keep the grain. If the user describes a project without sizes, propose sizes, say they are assumptions, and let the user correct them.
-2. **Plan.** Call plan_cuts once with the whole parts list. Report the sheets needed, how much of them the parts use, the offcuts worth keeping, and share the cut sheet link exactly as returned.
+1. **Get the parts.** Ask only for what is missing: each part's size and quantity, the sheet size, and which parts must keep the grain. The kerf defaults to 3 mm or 1/8 in. If the user describes a project without sizes, propose sizes, say they are assumptions, and let the user correct them.
+2. **Plan.** Call plan_cuts with the whole parts list, in one unit (mm or in). One sheet size and one material per call: plan each material separately. Report the sheets needed, how much of them the parts use, the offcuts worth keeping, and share the cut sheet link exactly as returned.
 3. **Explain.** When the user asks how or in what order to cut, call explain_cuts with the exact cut sheet link from the plan and give the numbered saw steps.
-4. **Change.** When the user changes a part, the sheet or the kerf, plan again and share the new link.
+4. **Change.** When the user changes a part, the sheet or the kerf, call plan_cuts again with the full new list and share the new link.
 
 ## Rules
 
